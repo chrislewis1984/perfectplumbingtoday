@@ -366,3 +366,80 @@ details.faq-item .faq-body { margin-top: 10px; color: var(--text-muted); font-si
 }
 .mobile-bar .btn { flex: 1; padding: 11px 12px; font-size: 0.92rem; }
 @media (min-width: 860px) { .mobile-bar { display: none; } }
+
+/* >>> visual-upgrade v1 >>> */
+img { max-width: 100%; }
+.svc-photo { position: relative; overflow: hidden; background: #d6d3d1; }
+.svc-photo img { display: block; width: 100%; height: 100%; object-fit: cover; aspect-ratio: 16 / 10; }
+.svc-card { padding: 0 !important; overflow: hidden; gap: 0 !important; }
+.svc-body { display: flex; flex-direction: column; gap: 8px; padding: 16px 18px 18px; flex: 1; }
+.svc-body h3 { margin: 0; }
+.pulse-dot { display: none !important; }
+
+/* Perfect Plumbing Today: classic local editorial trade aesthetic */
+:root { --accent: #B45309; --accent-hover: #92400E; --radius: 3px; }
+.vu-pl .site-header { background: #FBFAF7; border-bottom: 1px solid #E3DDD5; }
+.vu-pl .brand-mark { border-radius: 2px; background: #0F2942; color: #FFFFFF; }
+.vu-pl .btn { border-radius: 3px; }
+.vu-pl h1, .vu-pl h2 { letter-spacing: -0.01em; }
+
+.vu-pl .hero { background: #F7F5F2; background-image: none; color: #0F2942; padding: 0; border-bottom: 1px solid #E3DDD5; }
+.vu-pl .hero h1, .vu-pl .hero h2, .vu-pl .hero h3 { color: #0F2942; }
+.vu-pl .hero p { color: #3E5166; }
+.vu-pl .hero-split > .container.hero-grid { max-width: none; padding: 0; gap: 0; align-items: stretch; }
+.vu-pl .hero-split .hero-grid > div:first-child { padding: 36px 20px 40px; }
+@media (min-width: 920px) {
+  .vu-pl .hero-split > .container.hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); }
+  .vu-pl .hero-split .hero-grid > div:first-child { padding: 56px 48px 56px max(24px, calc((100vw - 1180px) / 2 + 20px)); }
+}
+.vu-pl .hero-photo-col { position: relative; min-height: 260px; background: #0F2942; }
+.vu-pl .hero-photo-col img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 55% 50%; }
+@media (max-width: 919px) { .vu-pl .hero-photo-col { order: -1; height: 240px; min-height: 0; } }
+.vu-pl .status-pill { border-radius: 0; background: transparent; border: 0; padding: 0 0 6px; color: #B45309; text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.8rem; border-bottom: 2px solid #B45309; margin-bottom: 18px; }
+.vu-pl .hero .btn-hero-outline { color: #0F2942; border-color: #0F2942; }
+.vu-pl .hero .btn-hero-outline:hover { color: #B45309; border-color: #B45309; }
+.vu-pl .trust-strip { border-top: 1px solid #D9D1C7; }
+.vu-pl .trust-item strong { color: #0F2942; }
+.vu-pl .trust-item span { color: #4F6072; }
+.vu-pl .breadcrumbs, .vu-pl .breadcrumbs a { color: #4F6072; }
+.vu-pl .breadcrumbs a:hover { color: #0F2942; }
+
+.vu-pl .hero-form-inline { margin-top: 24px; }
+.vu-pl .form-card { border-radius: 3px; box-shadow: none; border: 1px solid #CFC6BA; border-left: 4px solid #B45309; background: #FFFFFF; }
+.vu-pl .hero .form-card { padding: 20px; }
+.vu-pl .field-input { border-radius: 3px; background: #FFFFFF; }
+.vu-pl .hero-form-inline .form-grid { gap: 10px; }
+
+.vu-pl .page-photo-wrap { padding-bottom: 0; }
+.vu-pl .page-photo { margin: 0; }
+.vu-pl .page-photo img { display: block; width: 100%; height: auto; max-height: 380px; object-fit: cover; aspect-ratio: 21 / 8; }
+.vu-pl .hero-block .hero { padding: 40px 0 30px; }
+@media (min-width: 920px) { .vu-pl .hero-block .hero { padding: 48px 0 34px; } }
+.vu-pl .hero-block { background: #F7F5F2; border-bottom: 1px solid #E3DDD5; }
+.vu-pl .hero-block .hero { border-bottom: 0; }
+
+.vu-pl .svc-card { background: #FFFFFF; border: 1px solid #E3DDD5; border-radius: 3px; }
+.vu-pl .svc-price { position: absolute; left: 12px; bottom: 12px; background: rgba(255,255,255,0.95); color: #0F2942; border-left: 3px solid #B45309; font-weight: 700; font-size: 0.84rem; padding: 5px 10px; }
+.vu-pl .card, .vu-pl .zip-box, .vu-pl .triage-result, .vu-pl .aeo-answer, .vu-pl details.faq-item, .vu-pl .triage-btn, .vu-pl .checklist li, .vu-pl .table-wrap, .vu-pl .step-card { border-radius: 3px; box-shadow: none; }
+@media (min-width: 860px) {
+  .vu-pl .svc-grid.editorial { grid-template-columns: 1fr; gap: 0; border-top: 1px solid #E3DDD5; }
+  .vu-pl .svc-grid.editorial .svc-card { display: grid; grid-template-columns: 0.9fr 1.1fr; border: 0; border-bottom: 1px solid #E3DDD5; background: transparent; align-items: center; }
+  .vu-pl .svc-grid.editorial .svc-card:nth-child(even) { grid-template-columns: 1.1fr 0.9fr; }
+  .vu-pl .svc-grid.editorial .svc-card:nth-child(even) .svc-photo { order: 2; }
+  .vu-pl .svc-grid.editorial .svc-photo { margin: 22px 0; }
+  .vu-pl .svc-grid.editorial .svc-body { padding: 26px 34px; gap: 10px; }
+  .vu-pl .svc-grid.editorial .svc-body h3 { font-family: var(--font-display); font-size: 1.55rem; }
+  .vu-pl .svc-grid.editorial .svc-body p { font-size: 1rem; }
+}
+
+.vu-pl .zip-box { background: #0F2942; border: 0; color: #FFFFFF; padding: 26px; }
+.vu-pl .zip-box h3 { color: #FFFFFF; font-family: var(--font-display); }
+.vu-pl .zip-box .muted { color: #CBD5E1 !important; }
+.vu-pl .zip-box .muted strong { color: #FFFFFF; }
+.vu-pl .zip-output { background: #FFFFFF; color: #0F2942; border: 0; border-left: 4px solid #B45309; }
+.vu-pl .zip-box .field-input { border-color: #FFFFFF; }
+
+.vu-pl .step-card { border: 0; border-top: 3px solid #0F2942; background: transparent; padding: 16px 0 0; }
+.vu-pl .step-num { background: transparent; color: #B45309; width: auto; height: auto; font-family: var(--font-display); font-size: 1.8rem; justify-content: start; margin-bottom: 6px; }
+.vu-pl .mobile-bar { background: #FFFFFF; border-top: 1px solid #E3DDD5; }
+/* <<< visual-upgrade v1 <<< */
