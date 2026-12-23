@@ -1,0 +1,31 @@
+# Perfect Plumbing Today
+
+> Local plumbing request and quote matching for Petaluma, Sonoma County, and northern Marin.
+
+In Petaluma and Sonoma County, common plumbing repairs like drain cleaning or fixture fixes typically cost about $125–$350, emergency leak repairs about $175–$450, and water heater replacement about $1,800–$4,500. Same-day visits are often available for urgent leaks and backups.
+
+## Core Pages
+- [Home & Interactive Triage](https://perfectplumbingtoday.com/)
+- [Emergency Triage & Safety Guide](https://perfectplumbingtoday.com/emergency.html)
+- [Typical Regional Pricing](https://perfectplumbingtoday.com/pricing.html)
+- [Frequently Asked Questions](https://perfectplumbingtoday.com/faq.html)
+- [How Our Dispatch Network Works](https://perfectplumbingtoday.com/about.html)
+- [Request Dispatch / Quote](https://perfectplumbingtoday.com/contact.html)
+
+## Core Services
+- [Emergency Leak Repair](https://perfectplumbingtoday.com/services/emergency-leak-repair.html): Typical range $175–$450 typical repair. Burst pipe, ceiling drip, or running water you can't stop? Get a local plumber matched fast.
+- [Drain Cleaning](https://perfectplumbingtoday.com/services/drain-cleaning.html): Typical range $125–$350. Slow or backed-up sinks, tubs, and showers cleared by a local drain specialist.
+- [Water Heater Repair & Replacement](https://perfectplumbingtoday.com/services/water-heater-repair-replacement.html): Typical range $150–$400 repair; $1,800–$4,500 replacement. No hot water, leaks at the tank, or rumbling noises? Repair or replacement options explained.
+- [Sewer Line & Camera Inspection](https://perfectplumbingtoday.com/services/sewer-line-camera-inspection.html): Typical range $250–$600 inspection; $3,000–$12,000+ line repair. Recurring backups, gurgling drains, or soggy yard spots? A camera inspection shows what is happening underground.
+- [Toilet, Faucet & Fixture Repair](https://perfectplumbingtoday.com/services/toilet-faucet-fixture-repair.html): Typical range $125–$350. Running toilets, dripping faucets, and worn fixtures fixed to stop waste and water bills.
+- [Clogged Main Line Service](https://perfectplumbingtoday.com/services/clogged-main-line.html): Typical range $250–$700. All drains backing up at once? Main line clearing restores flow through the home's primary drain.
+
+## Service Areas (Petaluma & Sonoma County)
+- [Petaluma](https://perfectplumbingtoday.com/areas/petaluma.html) (ZIPs 94952, 94954): Downtown Petaluma, the east side, west Petaluma, and surrounding neighborhoods.
+- [Rohnert Park & Cotati](https://perfectplumbingtoday.com/areas/rohnert-park-cotati.html) (ZIPs 94928, 94931): Rohnert Park neighborhoods, Cotati, and nearby Sonoma State University area.
+- [Santa Rosa](https://perfectplumbingtoday.com/areas/santa-rosa.html) (ZIPs 95401–95405, 95407, 95409): Downtown Santa Rosa, Bennett Valley, Rincon Valley, Roseland, and surrounding neighborhoods.
+- [Novato](https://perfectplumbingtoday.com/areas/novato.html) (ZIPs 94945, 94947, 94949): North and south Novato, Ignacio, Hamilton, and surrounding Marin neighborhoods.
+- [Sebastopol & West Sonoma County](https://perfectplumbingtoday.com/areas/sebastopol-sonoma-county.html) (ZIP 95472): Sebastopol town center, surrounding rural roads, and nearby west county communities.
+
+## Disclosure
+Perfect Plumbing Today is an independent local dispatch and quote-matching network. All price ranges and arrival windows are typical regional estimates; final quotes are confirmed on-site before work begins.
